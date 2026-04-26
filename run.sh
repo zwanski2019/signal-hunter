@@ -1,11 +1,24 @@
 #!/usr/bin/env bash
+set -e
 echo ""
-echo "  📡 Signal Hunter v2.0 — Personal Safety Platform"
+echo "  📡 Signal Hunter v3.0 — Personal Safety Platform"
+echo "  ─────────────────────────────────────────────────"
 echo "  Installing dependencies..."
 echo ""
-pip install -q streamlit requests folium streamlit-folium pandas
+pip install -q -r requirements.txt
 echo ""
-echo "  Starting at http://localhost:8501"
-echo "  On phone: open http://YOUR_LOCAL_IP:8501"
+echo "  ✓ Dependencies installed"
 echo ""
-streamlit run app.py --server.port 8501 --server.headless false --server.address 0.0.0.0
+echo "  Starting Signal Hunter..."
+LOCAL_IP=$(hostname -I 2>/dev/null | awk '{print $1}' || echo "YOUR_IP")
+echo "  ➜  Desktop:  http://localhost:8501"
+echo "  ➜  Phone:    http://${LOCAL_IP}:8501"
+echo ""
+echo "  Press Ctrl+C to stop"
+echo "  ─────────────────────────────────────────────────"
+echo ""
+streamlit run app.py \
+  --server.port 8501 \
+  --server.headless true \
+  --server.address 0.0.0.0 \
+  --browser.gatherUsageStats false
