@@ -115,3 +115,23 @@ BLE scanning only detects broadcast advertisements — no connection to devices.
 ## 📄 License
 
 MIT License — see [LICENSE](LICENSE)
+
+## Platform support and interpretation
+
+Hardware access depends on the operating system, adapter, permissions, and runtime environment. Browser access to the Streamlit UI does not mean the server can inspect the browser user's local radios: BLE and Wi-Fi scans run where the application process has hardware access. Android packaging and desktop/server operation may therefore expose different capabilities.
+
+Treat anomaly alerts as prompts for further checking, not proof of surveillance, an IMSI catcher, stalking, or a radiation hazard. Radio environments are noisy, device identifiers can rotate, and many measurements require compatible hardware and independent confirmation. Do not use this app to identify, follow, or monitor another person.
+
+## Privacy and safety
+
+Run locally when possible. Review what location, scan history, and device observations are stored before sharing a report. Remove identifiers and location details from screenshots and issue reports. Emergency information is supplemental; use official local emergency services for urgent situations.
+
+## Contributing
+
+Issues and pull requests are welcome. Include your operating system, hardware/adapter model, Python version, sanitized logs, and steps to reproduce. Never attach another person's tracking identifiers, precise location history, or other personal data without their consent.
+
+## Project discovery
+
+**Suggested GitHub topics:** personal-safety, rf, bluetooth-le, privacy, streamlit, android, python
+
+For bug reports and feature requests, open a GitHub issue with a minimal reproduction and sanitized evidence. Contributions should include tests or a clear validation procedure. Please read the license before reusing or redistributing this project.
