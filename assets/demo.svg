@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="296" viewBox="0 0 640 296" role="img" aria-label="signal-hunter detection logic on sample data">
+<rect width="640" height="296" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect width="640" height="30" rx="10" fill="#161b22"/><rect y="20" width="640" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/><circle cx="38" cy="15" r="6" fill="#ffbd2e"/><circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="320.0" y="19" fill="#8b949e" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle">signal-hunter detection logic on sample data</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="18" y="56" fill="#7ee787" style="white-space:pre">$ python examples/offline_demo.py</text>
+<text x="18" y="74" fill="#c9d1d9" style="white-space:pre">BLE tracker classification (sample advertisements)</text>
+<text x="18" y="92" fill="#c9d1d9" style="white-space:pre">  TRACKER  Apple AirTag (nearby — precision mode)   name=(no name)</text>
+<text x="18" y="110" fill="#c9d1d9" style="white-space:pre">  TRACKER  Tile Tracker                             name=Tile</text>
+<text x="18" y="128" fill="#c9d1d9" style="white-space:pre">  TRACKER  Samsung SmartTag                         name=(no name)</text>
+<text x="18" y="146" fill="#c9d1d9" style="white-space:pre">  TRACKER  Apple AirTag (separated)                 name=(no name)</text>
+<text x="18" y="164" fill="#c9d1d9" style="white-space:pre">  DEVICE   Samsung Device                           name=Galaxy Buds2</text>
+<text x="18" y="182" fill="#c9d1d9" style="white-space:pre">  UNKNOWN  Unknown BLE Device                       name=(no name)</text>
+<text x="18" y="200" fill="#c9d1d9" style="white-space:pre"></text>
+<text x="18" y="218" fill="#c9d1d9" style="white-space:pre">Rogue AP rules (sample Wi-Fi scan)</text>
+<text x="18" y="236" fill="#c9d1d9" style="white-space:pre">  HIGH   EVIL_TWIN     CafeWiFi     BB:BB:BB:00:00:02</text>
+<text x="18" y="254" fill="#c9d1d9" style="white-space:pre">  MEDIUM OPEN_AP       FreeAirport  CC:CC:CC:00:00:03</text>
+<text x="18" y="272" fill="#c9d1d9" style="white-space:pre">  LOW    STRONG_HIDDEN (hidden)     DD:DD:DD:00:00:04</text>
+</g>
+</svg>

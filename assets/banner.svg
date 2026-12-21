@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Signal Hunter: Find BLE trackers and rogue Wi-Fi near you. Self-hosted, Streamlit, Android APK.">
+<rect width="1200" height="260" rx="14" fill="#0d1117"/>
+<rect x="0" y="0" width="10" height="260" rx="4" fill="#3fb950"/>
+<text x="60" y="130" fill="#e6edf3" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="72" font-weight="bold">Signal Hunter</text>
+<text x="60" y="190" fill="#8b949e" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26">Find BLE trackers and rogue Wi-Fi near you. Self-hosted, Streamlit, Android APK.</text>
+</svg>

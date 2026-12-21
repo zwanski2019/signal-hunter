@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in signal-hunter doesn't work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Include OS, Bluetooth/Wi-Fi adapter model and Python version. Never paste other people's tracker identifiers, MAC addresses or location history.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      description: Commit (`git rev-parse --short HEAD`) and whether you run it locally, as the APK or on Streamlit Cloud
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, language runtime version
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output or logs
+      render: text

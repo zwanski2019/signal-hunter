@@ -5,6 +5,26 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [Unreleased] — 2026-12-21
+
+### Added
+- `examples/offline_demo.py`: runs the tracker classifier and rogue-AP rules on sample data, no hardware needed.
+- CI workflow: compile check, offline demo and a headless Streamlit `AppTest` run of `app.py`.
+- CONTRIBUTING, SECURITY, issue and PR templates, social preview image.
+
+### Changed
+- README rewritten: live app link, real demo, fingerprint and rule tables, threat-score formula, privacy notes, and a Data column that marks each module live, simulated or illustrative.
+
+### Notes on 3.0.0
+Checked against the code on 2026-12-21, so the entries below read correctly:
+- Cell tower data is simulated around the IP-based location; there is no OpenCelliD lookup and no Z-score/IMEI-flip engine. The suspicious-tower checks are signal-strength and 2G-downgrade heuristics on that demo data.
+- The Unknown Threats scan combines BLE, Wi-Fi and an ARP sweep; it does not include the cell scan.
+- The radiation value is a random number in the normal background range, labelled as an EPA RadNet baseline.
+- `requirements.txt` lists streamlit, requests, folium, streamlit-folium, pandas and bleak; `pywifi`, `scapy` and the PWA manifest/service worker are not in the repository.
+- The Live Map records waypoints on demand rather than refreshing every 30 seconds.
+
+---
+
 ## [3.0.0] — 2026-04-26
 
 ### Added
