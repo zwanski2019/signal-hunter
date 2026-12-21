@@ -7,7 +7,6 @@
 [![Live app](https://img.shields.io/badge/live_app-streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://signal-hunter-zwanski.streamlit.app/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![CI](https://github.com/zwanski2019/signal-hunter/actions/workflows/ci.yml/badge.svg)](https://github.com/zwanski2019/signal-hunter/actions/workflows/ci.yml)
 [![Last commit](https://img.shields.io/github/last-commit/zwanski2019/signal-hunter)](https://github.com/zwanski2019/signal-hunter/commits/main)
 [![Stars](https://img.shields.io/github/stars/zwanski2019/signal-hunter?style=social)](https://github.com/zwanski2019/signal-hunter/stargazers)
 
